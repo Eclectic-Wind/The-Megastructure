@@ -26,8 +26,10 @@
     <script>
       (function () {
         function setInitialMode() {
+          // No saved choice yet: follow the system's light or dark setting.
           var darkModeEnabled = localStorage.getItem("darkModeEnabled");
-          if (darkModeEnabled === "true" || darkModeEnabled === null) {
+          var systemDark = !window.matchMedia || !window.matchMedia("(prefers-color-scheme: light)").matches;
+          if (darkModeEnabled === "true" || (darkModeEnabled === null && systemDark)) {
             document.documentElement.classList.add("dark-mode");
           } else {
             document.documentElement.classList.add("light-mode");

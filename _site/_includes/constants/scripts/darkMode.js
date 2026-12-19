@@ -2,8 +2,13 @@ import { elements } from './elements.js';
 import { config } from './config.js';
 
 export const DarkMode = {
+    // A saved choice wins; with none, follow the system's light or dark setting.
     isDarkModeEnabled() {
-        return localStorage.getItem(config.darkMode.storageKey) !== 'false';
+        const saved = localStorage.getItem(config.darkMode.storageKey);
+        if (saved !== null) {
+            return saved !== 'false';
+        }
+        return !window.matchMedia || !window.matchMedia('(prefers-color-scheme: light)').matches;
     },
 
     toggleDarkMode() {
@@ -53,5 +58,14 @@ export const DarkMode = {
             });
         }
         this.applyDarkMode(this.isDarkModeEnabled());
+
+        // Keep following the system while the visitor has not picked a mode.
+        if (window.matchMedia) {
+            window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', () => {
+                if (localStorage.getItem(config.darkMode.storageKey) === null) {
+                    this.applyDarkMode(this.isDarkModeEnabled());
+                }
+            });
+        }
     }
 };

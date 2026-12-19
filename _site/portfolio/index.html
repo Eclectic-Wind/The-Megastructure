@@ -13,7 +13,7 @@
 <meta name="description" content="Portfolio of Chris Siddharta Y. Villarin (Kam): art lead, concept artist and illustrator. Pixel Lead on God of War: Sons of Sparta.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 <script>
-(function(){var d=localStorage.getItem("darkModeEnabled");document.documentElement.classList.add(d==="true"||d===null?"dark-mode":"light-mode");})();
+(function(){var d=localStorage.getItem("darkModeEnabled"),sys=!window.matchMedia||!matchMedia("(prefers-color-scheme: light)").matches;document.documentElement.classList.add(d==="true"||(d===null&&sys)?"dark-mode":"light-mode");})();
 </script>
 <style>
 :root{
@@ -209,6 +209,10 @@ document.getElementById("main").innerHTML = S.map(([id,t,l]) => `<section class=
 // theme toggle, shared with the main site
 document.getElementById("mode").onclick = () => { const h = document.documentElement, dark = h.classList.contains("dark-mode");
   h.classList.toggle("dark-mode", !dark); h.classList.toggle("light-mode", dark); localStorage.setItem("darkModeEnabled", String(!dark)); };
+// with no saved choice, keep following the system's light or dark setting
+if (window.matchMedia) matchMedia("(prefers-color-scheme: light)").addEventListener("change", e => {
+  if (localStorage.getItem("darkModeEnabled") !== null) return; const h = document.documentElement;
+  h.classList.toggle("dark-mode", !e.matches); h.classList.toggle("light-mode", e.matches); });
 // cursor spotlight, like the main card
 document.addEventListener("pointermove", e => { const c = e.target.closest && e.target.closest(".spot"); if (!c) return;
   const r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px"); });
