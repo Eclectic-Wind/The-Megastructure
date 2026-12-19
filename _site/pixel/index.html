@@ -36,18 +36,19 @@ h2{margin:0;font-size:22px}
 .lock button,.ctl button{padding:10px 16px;border-radius:var(--r);border:2px solid var(--acc);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
 .lock button:hover,.ctl button:hover,.ctl button[aria-pressed=true]{background:var(--acc);color:var(--bg)}
 #err{min-height:1.5em;color:#ff9b9b;margin-top:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));grid-auto-flow:dense;gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
 .grid button{position:relative;display:flex;flex-direction:column;padding:0;border:2px solid transparent;border-radius:var(--r);background:var(--tile);color:var(--ink);cursor:zoom-in;overflow:hidden;text-align:left;font:inherit}
 .grid button:hover,.grid button:focus-visible{border-color:var(--acc);outline:none}
 .grid .im{height:200px;display:flex;align-items:center;justify-content:center;padding:10px}
-.grid img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.grid .im{flex:1}.grid img{width:100%;height:100%;object-fit:contain}
 .grid img.px{image-rendering:pixelated}
 .grid span{padding:6px 10px 8px;font-size:13px;color:var(--mute)}
 .grid button.wide{grid-column:span 2}
-.grid button.big{grid-column:span 2;grid-row:span 2}.grid .big .im{height:auto;flex:1;min-height:300px;max-height:460px}
-@media (max-width:760px){.grid button.big{grid-row:auto}.grid .big .im{min-height:0;height:340px}}
+.grid .det .im{height:auto;min-height:220px;padding:0}.grid .det img{object-fit:cover;image-rendering:pixelated}
+.grid button.big{grid-column:span 2}.grid .big .im{height:auto;flex:1;min-height:300px;max-height:460px}
+@media (max-width:760px){.grid .big .im{min-height:0;height:340px}}
 @media (max-width:520px){.grid{grid-template-columns:1fr 1fr}.grid button.wide{grid-column:span 2}
-.grid button.big{grid-column:span 2;grid-row:span 2}.grid .big .im{height:auto;flex:1;min-height:300px;max-height:460px}.grid .im{height:150px}}
+.grid button.big{grid-column:span 2}.grid .big .im{height:auto;flex:1;min-height:300px;max-height:460px}.grid .im{height:150px}}
 dialog{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#111316ee;color:#e4ebf0}
 dialog::backdrop{background:#000a}
 #view{position:absolute;inset:0 0 64px;overflow:auto;display:grid;place-items:center}
@@ -86,7 +87,7 @@ footer{text-align:center;color:var(--mute);font-size:13px}
     <button id="pv" aria-label="Previous">‹</button><button id="nx" aria-label="Next">›</button><button id="cl" aria-label="Close">✕</button></div></dialog>
 <script>
 {
-const SALT = "h5p76ulpNFumOyw1Dx5Vgw==", ITER = 250000, BOX = "8eHp4iCF8+oZLJu4fER2pjW9G/AjO69Nq5+h/VqjEDkm6VQmM/8fTSKhtghoxKGHOlZUYmUkLRoXUI9IZW2V11+Fku2dqirqbJ+x5ocMYWrELh2CzKz/o2u20NWzISRR9hGkB2B15cgJvRKzXGfZCrmJQR9SS5g414AoF9jskHEguoih4cvLKQlNlaJ4wqiIrzPhk/JOWzM5l7WKiFR9qQsRD1aMPYqEiDSAKlzraRrFVmAa9v28l1RWmhT+smuUqUXNh+RPCAsGHARQhKk0JAAKDiMoQN6h41443dVVTNXaZh5/VBbg2VySTIFkOy4kbWwdTCzKIJDO7PYJvMR6Jin74dGAHTTjdaEjICUb+ojKUSIGw2mSmO+HKjFhy5iu/tUQ+C9XxjSRjlLR9MToiQ5TacqwIlrCyvMyGpqtolkz3YCZQRu0D4hgGsprz9/hXILxyr8nFc2sUfzcQJvWSDaY5O9y+oKJmxL6HynNBFHSem/EzgSd0n4SPQLYclmPV0eArbXh4aayT3vueuzFAB2ZyXJvkKsyZ/xkR6uNmI+dXF4eX+Tqn6ZNQz+CWuJwKC50PNSukauWb125YVRYeipWkaOFyXTO2zUCEHrasRQXsLf+yeUXBmS2EEmF/kXxKtc/6EIBCv8p0BgE3BxnXRucFVz/Tudb61tLwneNUm3dQ0EqrFfZ+ncVibLf/wZMNcgf+J29esZ/zgjpXk9R6wfZJ20o3qOxlVOMp/hoImLJv8+uJv/BgPvApVMrI92skq7++AnIiMNvhIKW8+0PF0HtkP4YQ2ciJ0AZWmq69GOl9a2QuRF9ifmRt523gFtySiz9bTg/q3QyFun4l1bXgRejvd0VYTbv00s6i1GsSKHzZg2dj3RZ80U08Ox5ZQCvYxTAfDdkcFpHhMdA6+Arqdd4+fHjfF+xEDnYrVZrQugobLlah2zJJzSaMG+uYwxtcl27hph0+2FWA1N9csGLUE57doiyPqolI9LtC39t/nq1z+XLqmjVsGuyVMj2NBeosQVPxy70W0N7y/WNTsr0LJ7LvlyKqD4lhYsVe3lbETuhoXegdsPoioiEmGRPdjD++d87fnX9DRrXMr0tPlkvY6jsOt9TPP6mAHzolWWx11QXDlJojncKw++NgmKZFfd9iPHVJlD7QiCrM10jA43ELyNxH/FCvAFCTa96QQhrnMCrkXpkyRQT6CUyF9lLEvbNI8WDjpYRrm0CDY+HVHPs/mtLl414DKq30kTOYnbekJ4uhUPewlYoapjo7gETzSVX9za2ReaknSQIi9mRLE5CWg5QHjbkmYmdHvuSGqFR+Q2y4n4aQ/bgO1p/HpGw+tZtaphgiXUC/m6Qi3NJnmqvOjyScEApaWOYNi7Cbs957FHtjyoOEFYxijZX/W0q7C799zFlaCF7oW3cfaEtcPahWagrMnxs/JoBfeqJ7PA6bE7uOscINwHXDW69fHz6p+ft8Y1s3MwjRLbTnI8H1Mh+7QH1T7Kez5oahTLFxj6w183dMqSpAYzxcMMO0NloJhJaOENh5/50wTu0xR3VuwGuh+WXsyTaQJSS4+gIBSlpM/uSfhUh7bOGwhAXTkkpbK2/A9f2EMA6+tAJzbcLMOH7hFRJrAN2D8Xqxw==";
+const SALT = "fxxBA6V9hMRo7pnPl6QO/Q==", ITER = 250000, BOX = "Pb/A6GRPjhIj5M6802dHBEIWDtghR8eQwhzedbkOkmuMwpqGjpwaQBHb+Uo8BFEtPtPWnQd3IaWR1XqBe1e6P15rIIbNwHdxKHbFrtlDHiahL1HMBCLq6tkHRFMeW5aUg3ZCO9eIJmbRZQyI9/WHNOaQP9hCX7ADoVXOvhyDlnsj6yxdiYaLrK6BAuI+Mju/cI6T+M/89Cz1jJo2Ybjl+leSNX3v+RGZLW0OC6qEfBSJMHnSGywiz0jd3uLy6g0V7emQCvsO2+4BjJLV8+ZY6vYnoZr2KNZQd85iOAm3LBXzRa25WtCYukaX/1s9wlZZNAdiY6HWUUzTw8JpmN0xWfprBPhZQYcc0YjlEbYTv9kQEI2a76fCrpD9XHYGG6B+7w+CK04eO1JCAvOkPL1TyaUCxpIprRWNO+Ig+pnHHYmedqTT0dh8SBFmAQodOaaQJZ/VtlDZrJf+Ih4GvsH0806bQVWMWEXygAq7xqL61V44nhwYjHhP+f3R7LztIJ/N/3SVkjfw7OgDY9gTWRuyj7tm+kZKCjoK2JGtiQc3Jk+3emr7G0uHEhJagGMXqVHxOx70P3seRC+t30An8w9AbTDSnYcknK9e7VSXsdI8zykW06uCaV82EMgE4g1cQLp3X2wcM08M/PjoSXpCGLla7oTkyB9+/iGR+xGyGanhPOPkV2NGuB0clyuTZeaWiyXgBkB1KypY6Cu1WJ8bbJqy8UulpFOF0ifIlCxYkQ96XU0klcoCs80kY+xPA59wQxZScLhZ40zmWXF5RtEqnNJsX8QQP1KAa00Z8GDSWjNxKXkajnRZg0HzTdLpIDkyK96AMx7m2/jyyCL6fENnMt7JUDS8F6jISrPlUmolF3Ubey/43ANrxhBZkncynuynXLx5i1lVqdg6fwdL1sr2qczA8rrr3W+0bZ1MJeoHdBkzhdslaT2XC1B5ZwoFx9JukkJBx6xPuWdvu2P0/FT1jFifk0tkaEiPYJULTd26JnPnJ3SoA2oTouhd88ZVsX0XL7/w2jVXS/gQZl8qhwlnErYq6uNmyyXa94pbQn6ENznuPA8zSaDc9eIebyCC3FVOeRVLKKTTaBiA0KJms+e6Unwc2+TJKZ1FL8Sh3EvemdA7lvlSNaUpK5IL/mw2ac3azIq6dlD7AzhPVkhTpaGUniv7DhpLQomPRhuRJkr8ucJ0PEsrOIgdneVW5DSYlOpegwsvwQI4sAps7yJty1lOht3avCPC+ZZ5+EqPWYl9boofXPC0YzJFDLdaw610fIyaLI75fVW3NX6F7ZczSHPsyPd2dtofUs0pHTPNcEzPUFlpm5psu13fwPxo3vLVmRvFGMKTf4EMnhgiOMMJHCgKUD6BewGcvAbjijdwsVNrz4osgi8dwne6TnH0me9+8FEsDwreTyjMltcE4rZJP+IYAcaGXyFwTQYmgxFomsEJ8GlIiNqISAgpTlj6SQj/UWx3DCNTAW9sNX/CUCBnqruVWndB5lYcbzFwYZEzw9mbwRC3IWMgHl2JPmyms5M2SXF9eiLuVgctBCY6CY+/ToyP5/H7VekVKle5HdvM6lFJH4haOCv4Cch5t/Z2qswmx8b4hwujWgjo5dvzqCV9KIT5riNJBqMyQWqi2ri7QbvBk5sr6W22J/lwPWZq+aa9+V+/u1cbEoy16gYEUcunwZ2mGWyQB1SV8ghuTAYK/XLTj6q1RgU1SU/00ZxvAKE3sHvmfh7z/w/tt6UWSBfenwjrJEh94537IJ1vBWVCKUgQjZ/a41WOfDf9AHDZn8jRTA4HKF2YjHryr8cM7k2Y8ArMp1oGEg8twaU4w7QW352iKHMQYgFDlBUTeHUPQ4XCtKqi7XAcAdnBvneHoTggImQOcBfWFtHLbVmaclIpoS/f04ZkKzSqBeiT7PLDh8OQ5EzcZ5HVcxzKTut6k/8XvCnCKHKZ97LY8kGPSCDgGDP8exx2fsxPn7BOwq1EKg74U/w=";
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let key, flat = [];
@@ -110,9 +111,9 @@ async function unlock(pw) {
   document.getElementById("nav").innerHTML = one ? "" : groups.map(g => `<a href="#${esc(g.loc)}">${esc(g.t)}</a>`).join("");
   document.getElementById("groups").innerHTML = groups.map(g => `<section class="card" id="${esc(g.loc)}">${one ? "" : `<header><h2>${esc(g.t)}</h2><p>${g.items.length} piece${g.items.length>1?"s":""}</p></header>`}<div class="grid">${
     g.items.map(it => { flat.push({...it, g:g.t}); const i = flat.length - 1;
-      return `<button data-i="${i}" class="${it.big ? "big" : it.w/it.h > 1.8 ? "wide" : ""}" aria-label="${esc(it.t)}"><div class="im"><img data-id="${it.id}" alt="${esc(it.t)}" width="${it.w}" height="${it.h}"></div><span>${esc(it.t)}</span></button>`; }).join("")}</div></section>`).join("");
+      return `<button data-i="${i}" class="${it.det ? "det" : it.big ? "big" : it.w/it.h > 1.8 ? "wide" : ""}" aria-label="${esc(it.t)}"><div class="im"><img data-id="${it.id}" alt="${esc(it.t)}" width="${it.w}" height="${it.h}"></div><span>${esc(it.t)}</span></button>`; }).join("")}</div></section>`).join("");
   const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target);
-    img(e.target.dataset.id).then(u => { e.target.src = u; e.target.onload = () => e.target.classList.toggle("px", e.target.clientWidth >= e.target.naturalWidth); }); }), {rootMargin:"400px"});
+    img(e.target.dataset.id).then(u => { e.target.src = u; e.target.onload = () => { const t = e.target; t.classList.toggle("px", Math.min(t.clientWidth / t.naturalWidth, t.clientHeight / t.naturalHeight) >= 1); }; }); }), {rootMargin:"400px"});
   document.querySelectorAll("img[data-id]").forEach(i => io.observe(i));
 }
 const f = document.getElementById("f"), err = document.getElementById("err");
