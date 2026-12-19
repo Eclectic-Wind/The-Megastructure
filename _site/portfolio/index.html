@@ -88,7 +88,7 @@ h4{margin:0;font-size:13px;letter-spacing:.06em;color:var(--acc);font-weight:600
 .sec h2{margin:0;font-size:clamp(22px,3vw,28px);font-weight:600}
 .sec header p{margin:0;color:var(--mute);flex:1 1 300px}
 .grid{display:flex;flex-direction:column;gap:12px}
-.grow{display:flex;gap:12px;justify-content:center}
+.grow{display:flex;gap:12px;justify-content:center}.gcol{display:flex;flex-direction:column;gap:12px}
 .grid button{all:unset;cursor:zoom-in;display:block;flex:none;position:relative;border-radius:var(--r);overflow:hidden;border:2px solid transparent;background:var(--bg);transition:border-color .2s,box-shadow .6s ease,transform .4s var(--ease);width:100%;box-sizing:border-box}
 .grid button:hover,.grid button:focus-visible{border-color:var(--acc);box-shadow:0 0 40px var(--glow);transform:translateY(-2px);outline:none}
 .grid img{width:100%;height:100%;object-fit:cover}
@@ -168,7 +168,7 @@ dialog figure{overflow:hidden}dialog figcaption{position:relative;z-index:1;back
 
   <section class="card feat spot" aria-label="Featured piece">
     <button data-i="0" aria-label="Grotesque, view full size"><img src="img/creatures-grotesque.jpg" alt="Grotesque, a chained winged beast crouching in a moonlit alley"></button>
-    <div class="txt"><h4>FEATURED</h4><h3>Grotesque</h3><p>Creature card for The Realms of Golgantua.</p></div>
+    <div class="txt"><h4>FEATURED</h4><h3>Grotesque</h3><p>Creature design and card art for The Realms of Golgantua.</p></div>
   </section>
 
   <div id="main" style="display:contents"></div>
@@ -190,10 +190,10 @@ dialog figure{overflow:hidden}dialog figcaption{position:relative;z-index:1;back
 <div id="mm" aria-hidden="true"><img alt=""><div id="mmb"></div></div><button class="ctl" id="zi" aria-label="Zoom in"><i class="fas fa-magnifying-glass-plus"></i></button><button class="ctl" id="zo" aria-label="Zoom out"><i class="fas fa-magnifying-glass-minus"></i></button><button class="ctl" id="zr" aria-label="Reset zoom"><span id="zl">100%</span></button><button class="ctl" id="x" aria-label="Close"><i class="fas fa-xmark"></i></button><button class="ctl" id="pv" aria-label="Previous"><i class="fas fa-chevron-left"></i></button><button class="ctl" id="nx" aria-label="Next"><i class="fas fa-chevron-right"></i></button></dialog>
 <script>
 {
-const M = {"creatures":[{"f":"creatures-grotesque","t":"Grotesque","w":2000,"h":2000},{"f":"creatures-fire-elemental","t":"Fire elemental","w":2000,"h":1476},{"f":"creatures-harpy","t":"Harpy","w":2000,"h":1476},{"f":"creatures-lizardman","t":"Lizardman","w":2000,"h":1483},{"f":"creatures-warforged","t":"Warforged","w":2000,"h":1593},{"f":"creatures-vaerren","t":"Vaerren","w":2000,"h":1483}],"characters":[{"f":"characters-rover","t":"Rover","w":2000,"h":1243},{"f":"characters-anti-prophet","t":"Anti-Prophet","w":1626,"h":2000},{"f":"characters-field-notes","t":"Field notes","w":2000,"h":1937},{"f":"characters-caught-off-guard-ink","t":"Caught off guard, ink","w":2000,"h":2000}],"design":[{"f":"design-kaiv-character-concept","t":"Kaiv, character concept","w":1720,"h":853},{"f":"design-d-arc-character-sketches","t":"D'arc, character sketches","w":2000,"h":1450},{"f":"design-kaiv-character-sketches","t":"Kaiv, character sketches","w":1632,"h":1068}],"books":[{"f":"books-wings","t":"Wings","w":1548,"h":2000,"p":"Legend of Ahya"},{"f":"books-the-boat-door","t":"The boat door","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-the-white-bear","t":"The white bear","w":1884,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-shroud-of-the-familiar-cover","t":"Shroud of the Familiar, cover","w":1548,"h":2000},{"f":"books-what-waits-below","t":"What waits below","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-after-the-fire","t":"After the fire","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-holding-on","t":"Holding on","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-under-the-arch","t":"Under the arch","w":1967,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-storm","t":"Storm","w":1548,"h":2000,"p":"Shroud of the Familiar"}]};
+const M = {"creatures":[{"f":"creatures-grotesque","t":"Grotesque","w":2000,"h":2000},{"f":"creatures-fire-elemental","t":"Fire elemental","w":2000,"h":1476},{"f":"creatures-harpy","t":"Harpy","w":2000,"h":1476},{"f":"creatures-sprite","t":"Sprite","w":2000,"h":1484},{"f":"creatures-lizardman","t":"Lizardman","w":2000,"h":1483},{"f":"creatures-warforged","t":"Warforged","w":2000,"h":1593},{"f":"creatures-vaerren","t":"Vaerren","w":2000,"h":1483}],"characters":[{"f":"characters-rover","t":"Rover","w":2000,"h":1243},{"f":"characters-anti-prophet","t":"Anti-Prophet","w":1626,"h":2000},{"f":"characters-field-notes","t":"Field notes","w":2000,"h":1937},{"f":"characters-caught-off-guard-ink","t":"Caught off guard, ink","w":2000,"h":2000}],"design":[{"f":"design-kaiv-character-concept","t":"Kaiv, character concept","w":1720,"h":853},{"f":"design-d-arc-character-sketches","t":"D'arc, character sketches","w":2000,"h":1450},{"f":"design-kaiv-character-sketches","t":"Kaiv, character sketches","w":1632,"h":1068}],"books":[{"f":"books-wings","t":"Wings","w":1548,"h":2000,"p":"Legend of Ahya"},{"f":"books-the-boat-door","t":"The boat door","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-the-white-bear","t":"The white bear","w":1884,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-shroud-of-the-familiar-cover","t":"Shroud of the Familiar, cover","w":1548,"h":2000},{"f":"books-what-waits-below","t":"What waits below","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-after-the-fire","t":"After the fire","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-holding-on","t":"Holding on","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-under-the-arch","t":"Under the arch","w":1967,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-storm","t":"Storm","w":1548,"h":2000,"p":"Shroud of the Familiar"}]};
 const S = [
  ["characters","Characters","Painted character illustration and ink work.","fa-user","Characters"],
- ["creatures","Creatures","Painted creature cards for The Realms of Golgantua.","fa-dragon","Creatures"],
+ ["creatures","Creatures","Creatures I designed and painted for The Realms of Golgantua card game.","fa-dragon","Creatures"],
  ["books","Book and story illustration","Illustrations for Book I: Shroud of the Familiar by Cyrus A. Navale, and greyscale chapter art for every book of Legend of Ahya by Matthew Colvath.","fa-book-open","Books"],
  ["design","Character design","Exploration sketches through to final designs, and a turnaround with gear.","fa-pen-ruler","Design"]
 ];
@@ -216,25 +216,32 @@ if (window.matchMedia) matchMedia("(prefers-color-scheme: light)").addEventListe
 // no column runs longer than another. The first piece leads with a larger row of its own
 // (landscape) or shared with the next piece (portrait).
 const GAP = () => innerWidth <= 600 ? 8 : 12;
+const px = (b, w, h) => { b.style.width = Math.floor(w) + "px"; b.style.height = Math.floor(h) + "px"; return b; };
+const div = (cls, kids) => { const d = document.createElement("div"); d.className = cls; d.append(...kids); return d; };
 const layout = () => document.querySelectorAll(".grid").forEach(g => {
   const items = [...g.querySelectorAll("button[data-a]")]; if (!items.length) return;
-  const W = g.clientWidth, gap = GAP(), H = W < 600 ? 190 : 320, ar = b => +b.dataset.a;
-  const rows = [], lead = items[0];
-  const leadRow = ar(lead) >= 1.3 || items.length < 3 ? [lead] : [lead, items[1]];
-  rows.push({it: leadRow, max: W < 600 ? 520 : 600});
-  const rest = items.slice(leadRow.length);
+  const W = g.clientWidth, gap = GAP(), small = W < 700, H = small ? 190 : 320, ar = b => +b.dataset.a, out = [];
+  let rest = items.slice(1);
+  if (!small && items.length >= 3) {
+    // lead block: the lead piece large on the left, the next 2 (or 3, so no piece is left alone) stacked beside it
+    const m = items.length === 4 ? 3 : 2, lead = items[0], st = items.slice(1, 1 + m), a = ar(lead);
+    const inv = st.reduce((t, b) => t + 1 / ar(b), 0);
+    let w2 = (W - gap - a * (m - 1) * gap) / (a * inv + 1), h = (W - gap - w2) / a;
+    if (h > 620) { h = 620; w2 = (h - (m - 1) * gap) / inv; }
+    out.push(div("grow", [px(lead, a * h, h), div("gcol", st.map(b => px(b, w2, w2 / ar(b))))]));
+    rest = items.slice(1 + m);
+  } else {
+    const a = ar(items[0]), h = Math.min(small ? 520 : 600, W / a); out.push(div("grow", [px(items[0], a * h, h)]));
+  }
   if (rest.length) {
-    const total = rest.reduce((t, b) => t + ar(b), 0), k = Math.max(1, Math.min(rest.length, Math.round(total * H / W)));
+    const total = rest.reduce((t, b) => t + ar(b), 0), k = small ? Math.ceil(rest.length / 2) : Math.max(1, Math.ceil(rest.length / 4), Math.min(rest.length, Math.round(total * H / W)));
     let row = [], acc = 0, done = 0;
     rest.forEach((b, i) => { row.push(b); acc += ar(b); const left = rest.length - i - 1, rowsLeft = k - done;
-      if ((acc >= total / k * (done + 1) - ar(b) / 2 && rowsLeft > 1 && left >= rowsLeft - 1) || left === 0) {
-        rows.push({it: row, max: W < 600 ? 360 : 460}); row = []; done++; } });
+      if ((small ? row.length === 2 : acc >= total / k * (done + 1) - ar(b) / 2 && rowsLeft > 1 && left >= rowsLeft - 1) || left === 0) {
+        const sum = row.reduce((t, x) => t + ar(x), 0), rh = Math.min(small ? 360 : 460, (W - gap * (row.length - 1)) / sum);
+        out.push(div("grow", row.map(x => px(x, ar(x) * rh, rh)))); row = []; done++; } });
   }
-  g.replaceChildren(...rows.map(({it, max}) => {
-    const sum = it.reduce((t, b) => t + ar(b), 0), h = Math.min(max, (W - gap * (it.length - 1)) / sum);
-    const r = document.createElement("div"); r.className = "grow";
-    it.forEach(b => { b.style.width = Math.floor(ar(b) * h) + "px"; b.style.height = Math.floor(h) + "px"; r.append(b); });
-    return r; }));
+  g.replaceChildren(...out);
 });
 layout(); let lt; addEventListener("resize", () => { clearTimeout(lt); lt = setTimeout(layout, 120); });
 // cursor spotlight, like the main card
