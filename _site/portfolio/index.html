@@ -87,16 +87,15 @@ h4{margin:0;font-size:13px;letter-spacing:.06em;color:var(--acc);font-weight:600
 .sec header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:16px}
 .sec h2{margin:0;font-size:clamp(22px,3vw,28px);font-weight:600}
 .sec header p{margin:0;color:var(--mute);flex:1 1 300px}
-.grid{columns:3 260px;column-gap:14px}
-.design .grid{columns:1}
-.grid button{all:unset;cursor:zoom-in;display:block;break-inside:avoid;margin:0 0 14px;position:relative;border-radius:var(--r);overflow:hidden;border:2px solid transparent;background:var(--bg);transition:border-color .2s,box-shadow .6s ease,transform .4s var(--ease);width:100%;box-sizing:border-box}
+.grid{display:flex;flex-direction:column;gap:12px}
+.grow{display:flex;gap:12px;justify-content:center}
+.grid button{all:unset;cursor:zoom-in;display:block;flex:none;position:relative;border-radius:var(--r);overflow:hidden;border:2px solid transparent;background:var(--bg);transition:border-color .2s,box-shadow .6s ease,transform .4s var(--ease);width:100%;box-sizing:border-box}
 .grid button:hover,.grid button:focus-visible{border-color:var(--acc);box-shadow:0 0 40px var(--glow);transform:translateY(-2px);outline:none}
-.grid img{width:100%;height:auto}
+.grid img{width:100%;height:100%;object-fit:cover}
 .grid span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;font-size:14px;font-weight:600;color:#e4ebf0;background:linear-gradient(transparent,#000000c0);opacity:0;transition:opacity .2s}
 .grid button:hover span,.grid button:focus-visible span{opacity:1}
-.books .grid button:first-child{column-span:all;max-width:min(560px,100%);margin:0 auto 16px}
 @media(hover:none){.grid span{opacity:1}}
-@media(max-width:600px){.grid{columns:2 140px;column-gap:8px}.grid button{margin-bottom:8px}}
+@media(max-width:600px){.grid,.grow{gap:8px}}
 
 /* contact */
 .contact ul{list-style:none;margin:0;padding:0;max-width:680px}
@@ -191,7 +190,7 @@ dialog figure{overflow:hidden}dialog figcaption{position:relative;z-index:1;back
 <div id="mm" aria-hidden="true"><img alt=""><div id="mmb"></div></div><button class="ctl" id="zi" aria-label="Zoom in"><i class="fas fa-magnifying-glass-plus"></i></button><button class="ctl" id="zo" aria-label="Zoom out"><i class="fas fa-magnifying-glass-minus"></i></button><button class="ctl" id="zr" aria-label="Reset zoom"><span id="zl">100%</span></button><button class="ctl" id="x" aria-label="Close"><i class="fas fa-xmark"></i></button><button class="ctl" id="pv" aria-label="Previous"><i class="fas fa-chevron-left"></i></button><button class="ctl" id="nx" aria-label="Next"><i class="fas fa-chevron-right"></i></button></dialog>
 <script>
 {
-const M = {"creatures":[{"f":"creatures-grotesque","t":"Grotesque","w":2000,"h":2000},{"f":"creatures-fire-elemental","t":"Fire elemental","w":2000,"h":1476},{"f":"creatures-harpy","t":"Harpy","w":2000,"h":1476}],"characters":[{"f":"characters-rover","t":"Rover","w":2000,"h":1243},{"f":"characters-anti-prophet","t":"Anti-Prophet","w":1626,"h":2000},{"f":"characters-field-notes","t":"Field notes","w":2000,"h":1937},{"f":"characters-caught-off-guard-ink","t":"Caught off guard, ink","w":2000,"h":2000}],"design":[{"f":"design-kaiv-character-concept","t":"Kaiv, character concept","w":1720,"h":853},{"f":"design-d-arc-character-sketches","t":"D'arc, character sketches","w":2000,"h":1450},{"f":"design-kaiv-character-sketches","t":"Kaiv, character sketches","w":1632,"h":1068}],"books":[{"f":"books-wings","t":"Wings","w":1548,"h":2000,"p":"Legend of Ahya"},{"f":"books-the-boat-door","t":"The boat door","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-the-white-bear","t":"The white bear","w":1884,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-shroud-of-the-familiar-cover","t":"Shroud of the Familiar, cover","w":1548,"h":2000},{"f":"books-what-waits-below","t":"What waits below","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-after-the-fire","t":"After the fire","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-holding-on","t":"Holding on","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-under-the-arch","t":"Under the arch","w":1967,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-storm","t":"Storm","w":1548,"h":2000,"p":"Shroud of the Familiar"}]};
+const M = {"creatures":[{"f":"creatures-grotesque","t":"Grotesque","w":2000,"h":2000},{"f":"creatures-fire-elemental","t":"Fire elemental","w":2000,"h":1476},{"f":"creatures-harpy","t":"Harpy","w":2000,"h":1476},{"f":"creatures-lizardman","t":"Lizardman","w":2000,"h":1483},{"f":"creatures-warforged","t":"Warforged","w":2000,"h":1593},{"f":"creatures-vaerren","t":"Vaerren","w":2000,"h":1483}],"characters":[{"f":"characters-rover","t":"Rover","w":2000,"h":1243},{"f":"characters-anti-prophet","t":"Anti-Prophet","w":1626,"h":2000},{"f":"characters-field-notes","t":"Field notes","w":2000,"h":1937},{"f":"characters-caught-off-guard-ink","t":"Caught off guard, ink","w":2000,"h":2000}],"design":[{"f":"design-kaiv-character-concept","t":"Kaiv, character concept","w":1720,"h":853},{"f":"design-d-arc-character-sketches","t":"D'arc, character sketches","w":2000,"h":1450},{"f":"design-kaiv-character-sketches","t":"Kaiv, character sketches","w":1632,"h":1068}],"books":[{"f":"books-wings","t":"Wings","w":1548,"h":2000,"p":"Legend of Ahya"},{"f":"books-the-boat-door","t":"The boat door","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-the-white-bear","t":"The white bear","w":1884,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-shroud-of-the-familiar-cover","t":"Shroud of the Familiar, cover","w":1548,"h":2000},{"f":"books-what-waits-below","t":"What waits below","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-after-the-fire","t":"After the fire","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-holding-on","t":"Holding on","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-under-the-arch","t":"Under the arch","w":1967,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-storm","t":"Storm","w":1548,"h":2000,"p":"Shroud of the Familiar"}]};
 const S = [
  ["characters","Characters","Painted character illustration and ink work.","fa-user","Characters"],
  ["creatures","Creatures","Painted creature cards for The Realms of Golgantua.","fa-dragon","Creatures"],
@@ -204,7 +203,7 @@ const all = [{f:"creatures-grotesque", t:"Grotesque"}];
 document.getElementById("nav").innerHTML = S.map(([id,t,,ic,sh]) => `<a href="#${id}"><i class="fas ${ic}" aria-hidden="true"></i>${esc(sh)}</a>`).join("") + `<a href="#tools"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i>Tools</a><a href="#contact"><i class="fas fa-envelope" aria-hidden="true"></i>Contact</a>`;
 document.getElementById("main").innerHTML = S.map(([id,t,l]) => `<section class="card sec spot ${id}" id="${id}"><header><h2>${esc(t)}</h2><p>${esc(l)}</p></header><div class="grid">${
   M[id].filter(p => p.f !== "creatures-grotesque").map(p => { all.push(p); const i = all.length - 1;
-    return `<button data-i="${i}" aria-label="${esc(lab(p))}"><img src="img/${esc(p.f)}_t.jpg" width="${p.w}" height="${p.h}" loading="${i<5?"eager":"lazy"}" alt="${esc(p.t)}"><span>${esc(lab(p))}</span></button>`; }).join("")
+    return `<button data-i="${i}" data-a="${(p.w / p.h).toFixed(3)}" aria-label="${esc(lab(p))}"><img src="img/${esc(p.f)}_t.jpg" width="${p.w}" height="${p.h}" loading="${i<5?"eager":"lazy"}" alt="${esc(p.t)}"><span>${esc(lab(p))}</span></button>`; }).join("")
   }</div></section>`).join("");
 // theme toggle, shared with the main site
 document.getElementById("mode").onclick = () => { const h = document.documentElement, dark = h.classList.contains("dark-mode");
@@ -213,6 +212,31 @@ document.getElementById("mode").onclick = () => { const h = document.documentEle
 if (window.matchMedia) matchMedia("(prefers-color-scheme: light)").addEventListener("change", e => {
   if (localStorage.getItem("darkModeEnabled") !== null) return; const h = document.documentElement;
   h.classList.toggle("dark-mode", !e.matches); h.classList.toggle("light-mode", e.matches); });
+// Balanced rows: every row fills the width at one height, so no piece is cropped and
+// no column runs longer than another. The first piece leads with a larger row of its own
+// (landscape) or shared with the next piece (portrait).
+const GAP = () => innerWidth <= 600 ? 8 : 12;
+const layout = () => document.querySelectorAll(".grid").forEach(g => {
+  const items = [...g.querySelectorAll("button[data-a]")]; if (!items.length) return;
+  const W = g.clientWidth, gap = GAP(), H = W < 600 ? 190 : 320, ar = b => +b.dataset.a;
+  const rows = [], lead = items[0];
+  const leadRow = ar(lead) >= 1.3 || items.length < 3 ? [lead] : [lead, items[1]];
+  rows.push({it: leadRow, max: W < 600 ? 520 : 600});
+  const rest = items.slice(leadRow.length);
+  if (rest.length) {
+    const total = rest.reduce((t, b) => t + ar(b), 0), k = Math.max(1, Math.min(rest.length, Math.round(total * H / W)));
+    let row = [], acc = 0, done = 0;
+    rest.forEach((b, i) => { row.push(b); acc += ar(b); const left = rest.length - i - 1, rowsLeft = k - done;
+      if ((acc >= total / k * (done + 1) - ar(b) / 2 && rowsLeft > 1 && left >= rowsLeft - 1) || left === 0) {
+        rows.push({it: row, max: W < 600 ? 360 : 460}); row = []; done++; } });
+  }
+  g.replaceChildren(...rows.map(({it, max}) => {
+    const sum = it.reduce((t, b) => t + ar(b), 0), h = Math.min(max, (W - gap * (it.length - 1)) / sum);
+    const r = document.createElement("div"); r.className = "grow";
+    it.forEach(b => { b.style.width = Math.floor(ar(b) * h) + "px"; b.style.height = Math.floor(h) + "px"; r.append(b); });
+    return r; }));
+});
+layout(); let lt; addEventListener("resize", () => { clearTimeout(lt); lt = setTimeout(layout, 120); });
 // cursor spotlight, like the main card
 document.addEventListener("pointermove", e => { const c = e.target.closest && e.target.closest(".spot"); if (!c) return;
   const r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px"); });
