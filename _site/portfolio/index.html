@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>portfolio. Chris Siddharta Y. Villarin</title>
+<meta property="og:title" content="Chris Siddharta Y. Villarin (Kam), portfolio">
+<meta property="og:description" content="Art lead, concept artist and illustrator. Pixel Lead on God of War: Sons of Sparta.">
+<meta property="og:image" content="https://the--megastructure.net/portfolio/img/creatures-grotesque.jpg">
+<meta property="og:url" content="https://the--megastructure.net/portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/_includes/assets/images/anemos_pfp.png">
+<meta name="description" content="Portfolio of Chris Siddharta Y. Villarin (Kam): art lead, concept artist and illustrator. Pixel Lead on God of War: Sons of Sparta.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<script>
+(function(){var d=localStorage.getItem("darkModeEnabled");document.documentElement.classList.add(d==="true"||d===null?"dark-mode":"light-mode");})();
+</script>
+<style>
+:root{
+  --light-bg:#dcdee3;--light-container:#b2b6bf;--light-accent:#449aaf;--light-accent-2:#5a8aa8;--light-accent-3:#447185;--light-text:#262829;
+  --dark-bg:#1b1d21;--dark-container:#2c2f33;--dark-accent:#96d5ff;--dark-accent-2:#4f9ad9;--dark-accent-3:#3770a3;--dark-text:#e4ebf0;
+  --r:10px;--ease:cubic-bezier(0.23,1,0.32,1);
+}
+html,html.dark-mode{--bg:var(--dark-bg);--box:var(--dark-container);--acc:var(--dark-accent);--acc2:var(--dark-accent-2);--ink:var(--dark-text);--glow:#96d5ff1d;--spot:rgba(92,193,255,.06);--mute:#a7b3bd;color-scheme:dark}
+html.light-mode{--bg:var(--light-bg);--box:var(--light-container);--acc:var(--light-accent);--acc2:var(--light-accent-2);--ink:var(--light-text);--glow:#449aaf33;--spot:rgba(255,255,255,.12);--mute:#4a5156;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",Tahoma,Geneva,Verdana,sans-serif;transition:background-color .2s,color .2s}
+img{display:block;max-width:100%}
+a{color:inherit}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--acc2);border-radius:5px;border:2px solid var(--bg)}
+.page{width:min(1120px,100% - 32px);margin:0 auto;padding:24px 0 40px;display:grid;gap:22px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(8px)}
+.bar .in{width:min(1120px,100% - 32px);margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 0}
+.bar .home{flex:none;text-decoration:none;font-weight:600;opacity:.85;display:flex;align-items:center;gap:8px;min-height:44px}
+.bar .home:hover{opacity:1;color:var(--acc)}
+.bar nav{display:flex;gap:6px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.bar nav a{flex:none;display:flex;align-items:center;gap:8px;text-decoration:none;padding:8px 12px;min-height:40px;border-radius:var(--r);border:2px solid transparent;color:var(--mute);font-size:14px;transition:color .2s,border-color .2s}
+.bar nav a:hover,.bar nav a:focus-visible{color:var(--ink);border-color:var(--acc);outline:none}
+.toggle{flex:none;width:44px;height:44px;border-radius:var(--r);border:2px solid transparent;background:none;color:var(--acc);font-size:18px;cursor:pointer}
+.toggle:hover,.toggle:focus-visible{border-color:var(--acc);outline:none}
+.dark-mode .toggle .fa-sun,.light-mode .toggle .fa-moon{display:none}
+
+/* card: same build as the megastructure card */
+.card{position:relative;border:2px solid var(--acc);border-radius:var(--r);overflow:hidden;background:var(--box)}
+.banner{height:160px;position:relative;overflow:hidden}
+.banner video,.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8)}
+.light-mode .banner video,.light-mode .banner img{filter:brightness(1.2)}
+.links{position:absolute;top:18px;left:20px;display:flex;gap:18px;z-index:2}
+.links a{font-size:22px;opacity:.85;text-decoration:none;color:var(--ink)}
+.links a:hover{opacity:1}
+.pfp{position:absolute;left:50%;top:160px;transform:translate(-50%,-50%);width:132px;height:132px;border-radius:50%;border:6px solid var(--box);background:#000;overflow:hidden;z-index:3;box-shadow:0 0 0 2px var(--acc)}
+.pfp video,.pfp img{width:100%;height:100%;object-fit:cover}
+.panel{margin:76px 16px 16px;background:var(--bg);border:2px solid transparent;border-radius:var(--r);padding:clamp(16px,3vw,28px);position:relative;transition:box-shadow 2s ease}
+.panel:hover{box-shadow:0 0 50px var(--glow)}
+.spot::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),var(--spot) 0%,transparent 45%)}
+.spot:hover::before{opacity:1}
+h4{margin:0;font-size:13px;letter-spacing:.06em;color:var(--acc);font-weight:600}
+.name{margin:0;font-size:clamp(28px,4.4vw,40px);line-height:1.1;font-weight:600}
+.nick{color:var(--acc)}
+.role{margin:6px 0 0;font-size:clamp(16px,2vw,19px);color:var(--mute)}
+.row{display:flex;flex-wrap:wrap;border-top:1.5px solid color-mix(in srgb,var(--ink) 25%,transparent);margin-top:16px;padding-top:12px}
+.col{flex:1 1 200px;padding-right:16px}
+.col+.col{border-left:1.5px solid color-mix(in srgb,var(--ink) 25%,transparent);padding-left:16px}
+.col p{margin:3px 0 0}
+.col ul{margin:4px 0 0;padding:0;list-style:none}
+.col li{margin:2px 0}
+.col li b{font-weight:600}
+.col li small{color:var(--mute)}
+@media(max-width:620px){.col+.col{border-left:0;padding-left:0;padding-top:12px}.pfp{width:108px;height:108px}.panel{margin-top:64px}}
+
+/* featured */
+.feat{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:0;align-items:stretch}
+.feat button{all:unset;cursor:zoom-in;display:block;position:relative;overflow:hidden}
+.feat button img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;transition:transform .5s var(--ease)}
+.feat button:hover img{transform:scale(1.02)}
+.feat button:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.feat .txt{padding:clamp(18px,3vw,32px);display:flex;flex-direction:column;justify-content:center;gap:8px;background:var(--bg)}
+.feat .txt h3{margin:0;font-size:clamp(24px,3vw,32px);font-weight:600}
+.feat .txt p{margin:0;color:var(--mute)}
+@media(max-width:760px){.feat{grid-template-columns:1fr}.feat button img{height:auto}}
+
+/* sections */
+.sec{padding:clamp(16px,3vw,28px)}
+.sec header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:16px}
+.sec h2{margin:0;font-size:clamp(22px,3vw,28px);font-weight:600}
+.sec header p{margin:0;color:var(--mute);flex:1 1 300px}
+.grid{columns:3 260px;column-gap:14px}
+.design .grid{columns:1}
+.grid button{all:unset;cursor:zoom-in;display:block;break-inside:avoid;margin:0 0 14px;position:relative;border-radius:var(--r);overflow:hidden;border:2px solid transparent;background:var(--bg);transition:border-color .2s,box-shadow .6s ease,transform .4s var(--ease);width:100%;box-sizing:border-box}
+.grid button:hover,.grid button:focus-visible{border-color:var(--acc);box-shadow:0 0 40px var(--glow);transform:translateY(-2px);outline:none}
+.grid img{width:100%;height:auto}
+.grid span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;font-size:14px;font-weight:600;color:#e4ebf0;background:linear-gradient(transparent,#000000c0);opacity:0;transition:opacity .2s}
+.grid button:hover span,.grid button:focus-visible span{opacity:1}
+.books .grid button:first-child{column-span:all;max-width:min(560px,100%);margin:0 auto 16px}
+@media(hover:none){.grid span{opacity:1}}
+@media(max-width:600px){.grid{columns:2 140px;column-gap:8px}.grid button{margin-bottom:8px}}
+
+/* contact */
+.contact ul{list-style:none;margin:0;padding:0;max-width:680px}
+.contact li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:12px 0;border-bottom:1.5px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.contact li i{width:22px;text-align:center;color:var(--acc)}
+.contact li a{flex:1;font-size:clamp(16px,2.2vw,20px);text-decoration:none;overflow-wrap:anywhere}
+.contact li a:hover{color:var(--acc)}
+.contact button{min-height:40px;padding:0 14px;border:2px solid color-mix(in srgb,var(--ink) 25%,transparent);background:none;color:var(--ink);font:inherit;font-size:14px;border-radius:var(--r);cursor:pointer}
+.contact button:hover,.contact button:focus-visible{border-color:var(--acc);outline:none}
+footer{text-align:center;font-size:14px;color:var(--mute);padding:8px 0 28px}
+
+/* viewer */
+dialog{border:0;padding:0;background:color-mix(in srgb,var(--dark-bg) 96%,transparent);color:#e4ebf0;max-width:none;max-height:none;width:100vw;height:100%;margin:0}
+dialog::backdrop{background:#000c}
+dialog figure{margin:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:60px 16px 14px}
+dialog img{max-height:100%;max-width:100%;margin:auto;object-fit:contain;border-radius:6px}
+dialog figcaption{display:flex;justify-content:space-between;gap:16px;padding:10px 4px 0;width:min(1120px,100%);margin:0 auto}
+dialog figcaption small{color:#a7b3bd}
+.ctl{position:absolute;border:2px solid #96d5ff55;background:#2c2f33cc;color:#e4ebf0;width:48px;height:48px;border-radius:var(--r);font-size:18px;cursor:pointer}
+.ctl:hover,.ctl:focus-visible{border-color:#96d5ff;outline:none}
+#x{top:8px;right:12px}#pv{left:12px;top:calc(50% - 24px)}#nx{right:12px;top:calc(50% - 24px)}
+@media(max-width:600px){#pv,#nx{top:auto;bottom:10px}#pv{left:auto;right:70px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.banner video,.pfp video{display:none}}
+dialog figure{overflow:hidden}dialog figcaption{position:relative;z-index:1;background:#1b1d21e6;border-radius:8px;padding:8px 12px!important}#lbi{touch-action:none;transform-origin:center;user-select:none;-webkit-user-drag:none;cursor:zoom-in}#zi{top:8px;right:72px}#zo{top:8px;right:132px}#zr{top:8px;right:192px;width:auto;padding:0 12px;font-size:14px}.zhint{opacity:.7}@media(max-width:600px){.zhint{display:none}}
+#mm{position:absolute;left:12px;bottom:70px;width:150px;border:2px solid #96d5ff88;border-radius:8px;overflow:hidden;background:#1b1d21;display:none;cursor:crosshair;z-index:2;box-shadow:0 4px 18px #0008}#mm img{display:block;width:100%;height:auto}#mmb{position:absolute;border:2px solid #96d5ff;background:#96d5ff22;box-shadow:0 0 0 999px #0006;pointer-events:none}@media(max-width:600px){#mm{width:96px;bottom:70px}}
+.ctl{z-index:3}@media(max-width:600px){dialog figure{padding-bottom:70px}}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}.tl li{background:var(--bg);border:2px solid transparent;border-radius:var(--r);padding:16px 18px;transition:border-color .2s,box-shadow .6s}.tl li:hover{border-color:var(--acc);box-shadow:0 0 40px var(--glow)}.tl h3{margin:0 0 6px;font-size:17px;font-weight:600}.tl h3 a{color:var(--acc);text-decoration:none}.tl h3 a:hover{text-decoration:underline}.tl p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:1100px){.bar nav a i{display:none}.bar nav a{padding:8px 9px}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="in">
+  <a class="home" href="/" title="Back to the megastructure"><i class="fas fa-arrow-left" aria-hidden="true"></i> kam.</a>
+  <nav id="nav" aria-label="Portfolio sections"></nav>
+  <button class="toggle" id="mode" aria-label="Toggle light and dark mode"><i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i></button>
+</div></div>
+
+<main class="page">
+  <section class="card" aria-label="Profile">
+    <div class="banner">
+      <video autoplay muted loop playsinline preload="auto" poster="/_includes/assets/images/card_bg_poster.jpg" aria-hidden="true"><source src="/_includes/assets/images/card_bg.mp4" type="video/mp4"></video>
+      <div class="links">
+        <a href="mailto:cs.villarin02@gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+        <a href="https://github.com/Eclectic-Wind" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://www.mobygames.com/person/1748799/chris-siddharta-villarin/" target="_blank" rel="noopener" aria-label="Game credits on MobyGames"><i class="fas fa-gamepad" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="pfp"><video autoplay muted loop playsinline preload="auto" poster="/_includes/assets/images/anemos_pfp_glitch_poster.jpg" aria-hidden="true"><source src="/_includes/assets/images/anemos_pfp_glitch.mp4" type="video/mp4"></video></div>
+    <div class="panel spot">
+      <h1 class="name">Chris Siddharta Y. Villarin <span class="nick">· Kam.</span></h1>
+      <p class="role">Art lead, concept artist and illustrator. Pipelines, process and the tools that help artists do their best work.</p>
+      <div class="row">
+        <div class="col">
+          <h4>CREDITS</h4>
+          <ul>
+            <li><b>God of War: Sons of Sparta</b> <small>2026 · Pixel Lead</small></li>
+            <li><b>Vampire Survivors: Ode to Castlevania</b> <small>2024 · Environments</small></li>
+            <li><b>Five Nights at Freddy's: Into the Pit</b> <small>2024 · Pixel Artist</small></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>NOW</h4>
+          <p>Pixel Art Lead and R&amp;D at Mega Cat Studios. Led 30+ artists at peak production.</p>
+          <h4 style="margin-top:12px">BASED</h4>
+          <p>Philippines, GMT+8 · open to remote work</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card feat spot" aria-label="Featured piece">
+    <button data-i="0" aria-label="Grotesque, view full size"><img src="img/creatures-grotesque.jpg" alt="Grotesque, a chained winged beast crouching in a moonlit alley"></button>
+    <div class="txt"><h4>FEATURED</h4><h3>Grotesque</h3><p>Creature card for The Realms of Golgantua.</p></div>
+  </section>
+
+  <div id="main" style="display:contents"></div>
+
+  <section class="card sec spot" id="tools"><header><h2>Pipeline and tools</h2><p>Process and tools I build so artists can do their best work with less rework.</p></header><ul class="tl"><li><h3>Art lead and R&D, Mega Cat Studios</h3><p>Led 30+ artists at peak production: art review, training and onboarding, style guides and docs. In the studio's R&D team I research and build art pipelines, including AI art integration, 2D-to-3D workflows and motion capture to 2D animation.</p></li><li><h3><a href="https://github.com/Eclectic-Wind/TilesetStudio" target="_blank" rel="noopener">Tileset Studio <span aria-hidden="true">↗</span></a></h3><p>Browser app where artists lay 3D shapes over a pixel tileset, then export height, lighting and material maps and engine-ready bundles for Godot. Self-initiated, used by Mega Cat's artists.</p></li><li><h3>Lighting Studio</h3><p>Lights a Tileset Studio scene with sun, point, spot and area lights, soft shadows and ambient occlusion, and renders finished images up to 4K. Self-initiated.</p></li><li><h3><a href="https://eclectic-wind.github.io/CIEDE2000-Palette-Generator/" target="_blank" rel="noopener">CIEDE2000 Palette Generator <span aria-hidden="true">↗</span></a></h3><p>Reduces concept art to its core colours with the CIEDE2000 colour-difference formula, so it can become pixel art quickly. Try it in the browser.</p></li><li><h3><a href="https://github.com/Eclectic-Wind/gif-denoiser" target="_blank" rel="noopener">GIF Denoiser <span aria-hidden="true">↗</span></a></h3><p>Cleans animated GIF references while keeping one consistent palette, for cel-shaded pixel art workflows.</p></li><li><h3>Low Poly Studio and Aseprite export</h3><p>Model, paint, rig and animate low-poly assets in one place, and an Aseprite extension for faster, consistent sprite exports.</p></li></ul></section>
+
+  <section class="card sec contact spot" id="contact">
+    <header><h2>Contact</h2><p>Open to art lead, pipeline, concept and illustration work, full time or contract.</p></header>
+    <ul>
+      <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:cs.villarin02@gmail.com">cs.villarin02@gmail.com</a><button data-c="cs.villarin02@gmail.com">Copy</button></li>
+      <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:kam.paradox1a@gmail.com">kam.paradox1a@gmail.com</a><button data-c="kam.paradox1a@gmail.com">Copy</button></li>
+      <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+639762692094">+63 976 269 2094</a><button data-c="+639762692094">Copy</button></li>
+    </ul>
+  </section>
+</main>
+<footer>kam. 2026. all rights reserved. All artwork on this page is by Chris Siddharta Y. Villarin.</footer>
+
+<dialog id="lb" aria-label="Artwork viewer"><figure><img id="lbi" alt=""><figcaption><span id="lbt" aria-live="polite"></span><small><span class="zhint">Scroll, pinch or double-click to zoom, drag to pan, swipe to change · </span><span id="lbn"></span></small></figcaption></figure>
+<div id="mm" aria-hidden="true"><img alt=""><div id="mmb"></div></div><button class="ctl" id="zi" aria-label="Zoom in"><i class="fas fa-magnifying-glass-plus"></i></button><button class="ctl" id="zo" aria-label="Zoom out"><i class="fas fa-magnifying-glass-minus"></i></button><button class="ctl" id="zr" aria-label="Reset zoom"><span id="zl">100%</span></button><button class="ctl" id="x" aria-label="Close"><i class="fas fa-xmark"></i></button><button class="ctl" id="pv" aria-label="Previous"><i class="fas fa-chevron-left"></i></button><button class="ctl" id="nx" aria-label="Next"><i class="fas fa-chevron-right"></i></button></dialog>
+<script>
+{
+const M = {"creatures":[{"f":"creatures-grotesque","t":"Grotesque","w":2000,"h":2000},{"f":"creatures-fire-elemental","t":"Fire elemental","w":2000,"h":1476},{"f":"creatures-harpy","t":"Harpy","w":2000,"h":1476}],"characters":[{"f":"characters-rover","t":"Rover","w":2000,"h":1243},{"f":"characters-anti-prophet","t":"Anti-Prophet","w":1626,"h":2000},{"f":"characters-field-notes","t":"Field notes","w":2000,"h":1937},{"f":"characters-caught-off-guard-ink","t":"Caught off guard, ink","w":2000,"h":2000}],"design":[{"f":"design-kaiv-character-concept","t":"Kaiv, character concept","w":1720,"h":853},{"f":"design-d-arc-character-sketches","t":"D'arc, character sketches","w":2000,"h":1450},{"f":"design-kaiv-character-sketches","t":"Kaiv, character sketches","w":1632,"h":1068}],"books":[{"f":"books-wings","t":"Wings","w":1548,"h":2000,"p":"Legend of Ahya"},{"f":"books-the-boat-door","t":"The boat door","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-the-white-bear","t":"The white bear","w":1884,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-shroud-of-the-familiar-cover","t":"Shroud of the Familiar, cover","w":1548,"h":2000},{"f":"books-what-waits-below","t":"What waits below","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-after-the-fire","t":"After the fire","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-holding-on","t":"Holding on","w":1548,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-under-the-arch","t":"Under the arch","w":1967,"h":2000,"p":"Shroud of the Familiar"},{"f":"books-storm","t":"Storm","w":1548,"h":2000,"p":"Shroud of the Familiar"}]};
+const S = [
+ ["characters","Characters","Painted character illustration and ink work.","fa-user","Characters"],
+ ["creatures","Creatures","Painted creature cards for The Realms of Golgantua.","fa-dragon","Creatures"],
+ ["books","Book and story illustration","Illustrations for Book I: Shroud of the Familiar by Cyrus A. Navale, and greyscale chapter art for every book of Legend of Ahya by Matthew Colvath.","fa-book-open","Books"],
+ ["design","Character design","Exploration sketches through to final designs, and a turnaround with gear.","fa-pen-ruler","Design"]
+];
+const lab = p => p.p ? `${p.t} · ${p.p}` : p.t;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const all = [{f:"creatures-grotesque", t:"Grotesque"}];
+document.getElementById("nav").innerHTML = S.map(([id,t,,ic,sh]) => `<a href="#${id}"><i class="fas ${ic}" aria-hidden="true"></i>${esc(sh)}</a>`).join("") + `<a href="#tools"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i>Tools</a><a href="#contact"><i class="fas fa-envelope" aria-hidden="true"></i>Contact</a>`;
+document.getElementById("main").innerHTML = S.map(([id,t,l]) => `<section class="card sec spot ${id}" id="${id}"><header><h2>${esc(t)}</h2><p>${esc(l)}</p></header><div class="grid">${
+  M[id].filter(p => p.f !== "creatures-grotesque").map(p => { all.push(p); const i = all.length - 1;
+    return `<button data-i="${i}" aria-label="${esc(lab(p))}"><img src="img/${esc(p.f)}_t.jpg" width="${p.w}" height="${p.h}" loading="${i<5?"eager":"lazy"}" alt="${esc(p.t)}"><span>${esc(lab(p))}</span></button>`; }).join("")
+  }</div></section>`).join("");
+// theme toggle, shared with the main site
+document.getElementById("mode").onclick = () => { const h = document.documentElement, dark = h.classList.contains("dark-mode");
+  h.classList.toggle("dark-mode", !dark); h.classList.toggle("light-mode", dark); localStorage.setItem("darkModeEnabled", String(!dark)); };
+// cursor spotlight, like the main card
+document.addEventListener("pointermove", e => { const c = e.target.closest && e.target.closest(".spot"); if (!c) return;
+  const r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px"); });
+document.getElementById("contact").addEventListener("click", async e => { const b = e.target.closest("button[data-c]"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.c); b.textContent = "Copied"; } catch { b.textContent = "Select and copy"; }
+  setTimeout(() => b.textContent = "Copy", 1800); });
+const lb = document.getElementById("lb"), im = document.getElementById("lbi");
+let cur = 0;
+// zoom and pan: wheel, pinch, double-click, drag, +/- buttons
+const Z = {s:1, x:0, y:0}, P = new Map(); let pinch = 0;
+const clamp = () => { const mx = Math.max(0, (im.offsetWidth * Z.s - lb.clientWidth) / 2 + 40), my = Math.max(0, (im.offsetHeight * Z.s - lb.clientHeight) / 2 + 40);
+  Z.x = Math.max(-mx, Math.min(mx, Z.x)); Z.y = Math.max(-my, Math.min(my, Z.y)); };
+const apply = () => { clamp(); im.style.transform = `translate(${Z.x}px,${Z.y}px) scale(${Z.s})`; im.style.cursor = Z.s > 1 ? "grab" : "zoom-in";
+  document.getElementById("zl").textContent = Math.round(Z.s * 100) + "%"; requestAnimationFrame(mmUpdate); };
+const reset = () => { Z.s = 1; Z.x = 0; Z.y = 0; apply(); };
+const zoomAt = (f, cx, cy) => { const r = im.getBoundingClientRect(), ns = Math.min(8, Math.max(1, Z.s * f)), k = ns / Z.s;
+  Z.x += (cx - (r.left + r.width / 2)) * (1 - k); Z.y += (cy - (r.top + r.height / 2)) * (1 - k); Z.s = ns;
+  if (Z.s === 1) { Z.x = 0; Z.y = 0; } apply(); };
+const mid = () => { const r = im.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+lb.addEventListener("wheel", e => { e.preventDefault(); zoomAt(Math.exp(-Math.max(-300, Math.min(300, e.deltaY)) * 0.0015), e.clientX, e.clientY); }, {passive:false});
+im.addEventListener("dblclick", e => zoomAt(Z.s > 1 ? 1 / Z.s : 2.5, e.clientX, e.clientY));
+let sw = null;
+im.addEventListener("pointerdown", e => { try { im.setPointerCapture(e.pointerId); } catch {} P.set(e.pointerId, [e.clientX, e.clientY]); sw = P.size === 1 ? [e.clientX, e.clientY] : null; });
+im.addEventListener("pointermove", e => { if (!P.has(e.pointerId)) return; const [px, py] = P.get(e.pointerId); P.set(e.pointerId, [e.clientX, e.clientY]);
+  if (P.size === 2) { const [a, b] = [...P.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+    if (pinch) zoomAt(d / pinch, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); pinch = d; return; }
+  if (Z.s > 1) { Z.x += e.clientX - px; Z.y += e.clientY - py; im.style.cursor = "grabbing"; apply(); } });
+const up = e => { if (sw && Z.s <= 1.01 && e.type === "pointerup") { const dx = e.clientX - sw[0], dy = e.clientY - sw[1];
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(cur + (dx < 0 ? 1 : -1)); } sw = null;
+  P.delete(e.pointerId); if (P.size < 2) pinch = 0; };
+im.addEventListener("pointerup", up); im.addEventListener("pointercancel", up);
+
+// mini-map: shows which part of the piece is in view; click or drag on it to move there
+const mm = document.getElementById("mm"), mmi = mm.querySelector("img"), mmb = document.getElementById("mmb");
+const mmUpdate = () => { if (Z.s <= 1.01 || !im.offsetWidth) { mm.style.display = "none"; return; } mm.style.display = "block";
+  const r = im.getBoundingClientRect(), v = lb.getBoundingClientRect();
+  const l = Math.max(0, (v.left - r.left) / r.width), t = Math.max(0, (v.top - r.top) / r.height),
+        rr = Math.min(1, (v.right - r.left) / r.width), b = Math.min(1, (v.bottom - r.top) / r.height);
+  Object.assign(mmb.style, {left: l * 100 + "%", top: t * 100 + "%", width: Math.max(0, rr - l) * 100 + "%", height: Math.max(0, b - t) * 100 + "%"}); };
+const mmGo = e => { const m = mmi.getBoundingClientRect(), u = (e.clientX - m.left) / m.width, w = (e.clientY - m.top) / m.height,
+  r = im.getBoundingClientRect(), v = lb.getBoundingClientRect();
+  Z.x += (v.left + v.width / 2) - (r.left + u * r.width); Z.y += (v.top + v.height / 2) - (r.top + w * r.height); apply(); };
+let mmDrag = false;
+mm.addEventListener("pointerdown", e => { e.stopPropagation(); mmDrag = true; mm.setPointerCapture(e.pointerId); mmGo(e); });
+mm.addEventListener("pointermove", e => { if (mmDrag) mmGo(e); });
+mm.addEventListener("pointerup", () => mmDrag = false);
+mm.addEventListener("click", e => e.stopPropagation());
+document.getElementById("zi").onclick = () => zoomAt(1.5, ...mid());
+document.getElementById("zo").onclick = () => zoomAt(1 / 1.5, ...mid());
+document.getElementById("zr").onclick = reset;
+
+const show = i => { reset(); cur = (i + all.length) % all.length; const p = all[cur];
+  im.src = `img/${p.f}.jpg`; mmi.src = `img/${p.f}_t.jpg`; im.alt = p.t;
+  document.getElementById("lbt").textContent = lab(p);
+  document.getElementById("lbn").textContent = `${cur + 1} / ${all.length}`; };
+document.addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (!b) return; show(+b.dataset.i); lb.showModal(); });
+document.getElementById("x").onclick = () => lb.close();
+document.getElementById("pv").onclick = () => show(cur - 1);
+document.getElementById("nx").onclick = () => show(cur + 1);
+lb.addEventListener("click", e => { if (e.target === lb || e.target.tagName === "FIGURE") lb.close(); });
+addEventListener("keydown", e => { if (!lb.open) return; const k = e.key, zoomed = Z.s > 1.01;
+  if (k === "+" || k === "=") return zoomAt(1.5, ...mid()); if (k === "-") return zoomAt(1 / 1.5, ...mid()); if (k === "0") return reset();
+  const pan = {ArrowLeft:[80,0], ArrowRight:[-80,0], ArrowUp:[0,80], ArrowDown:[0,-80]}[k];
+  if (pan && zoomed) { e.preventDefault(); Z.x += pan[0]; Z.y += pan[1]; return apply(); }
+  if (k === "ArrowLeft") show(cur - 1); if (k === "ArrowRight") show(cur + 1); });
+}
+</script>
+</body>
+</html>
